@@ -1,0 +1,163 @@
+{
+  "total_products": 83,
+  "price_stats": {
+    "min": 18.89,
+    "p25": 34.9,
+    "median": 39.9,
+    "p75": 49.9,
+    "max": 89.9,
+    "mean": 44.30108433734943
+  },
+  "price_band_share_pct": {
+    "中端(20-50)": 72.29,
+    "高价(>50)": 24.1,
+    "低价(<20)": 3.61
+  },
+  "brand_cr3_pct": 26.51,
+  "brand_cr5_pct": 37.35,
+  "material_share_pct": {
+    "棉类": 83.13,
+    "其他/未标注": 16.87
+  },
+  "sock_type_share_pct": {
+    "中筒": 46.99,
+    "短袜": 25.3,
+    "船袜": 12.05,
+    "长筒": 6.02,
+    "其他": 6.02,
+    "运动袜": 3.61
+  },
+  "hot_top10": [
+    {
+      "product_id": "3034383",
+      "title": "浪莎<font class=\"skcolor_ljg\">袜子</font>男纯棉男袜抗菌全棉舒适黑色男士<font class=\"skcolor_ljg\">袜子</font>中筒商务休闲棉袜6双装",
+      "price": 36.0,
+      "comments_count": 2000000,
+      "shop_name": "浪莎京东自营官方旗舰店",
+      "is_self_support_num": 1,
+      "material_tag": "棉类",
+      "price_band": "中端(20-50)",
+      "hot_score": 8.429762031188254
+    },
+    {
+      "product_id": "100080335318",
+      "title": "一只鱼袜子男士10A级抗菌防臭春夏季运动袜中筒长袜休闲棉袜透气",
+      "price": 56.5,
+      "comments_count": 1000000,
+      "shop_name": "一只鱼京东自营旗舰店",
+      "is_self_support_num": 1,
+      "material_tag": "棉类",
+      "price_band": "高价(>50)",
+      "hot_score": 7.973531356880077
+    },
+    {
+      "product_id": "100195873558",
+      "title": "京东京造【纯棉100%】6双男式短袜10A抗菌休闲透气袜子男夏季 黑白灰",
+      "price": 29.8,
+      "comments_count": 500000,
+      "shop_name": "京东京造自营旗舰店",
+      "is_self_support_num": 1,
+      "material_tag": "棉类",
+      "price_band": "中端(20-50)",
+      "hot_score": 7.667300957571282
+    },
+    {
+      "product_id": "100121367042",
+      "title": "猫人6双男士<font class=\"skcolor_ljg\">袜子</font>男【100%纯棉抑菌防臭】提花中筒袜吸汗透气商务袜",
+      "price": 28.0,
+      "comments_count": 500000,
+      "shop_name": "猫人Miiow京东自营旗舰店",
+      "is_self_support_num": 1,
+      "material_tag": "棉类",
+      "price_band": "中端(20-50)",
+      "hot_score": 7.667300957571282
+    },
+    {
+      "product_id": "100024104180",
+      "title": "猫人10双装男士袜子男秋冬中筒袜棉袜男休闲棉袜运动篮球袜男潮袜",
+      "price": 49.9,
+      "comments_count": 200000,
+      "shop_name": "猫人Miiow京东自营旗舰店",
+      "is_self_support_num": 1,
+      "material_tag": "棉类",
+      "price_band": "中端(20-50)",
+      "hot_score": 7.163342705034722
+    },
+    {
+      "product_id": "100060036584",
+      "title": "有棵树男士袜子男纯棉中筒袜10A抗菌防臭商务袜吸汗透气抗起球休闲长袜",
+      "price": 45.4,
+      "comments_count": 200000,
+      "shop_name": "有棵树（YOUKESHU）京东自营旗舰店",
+      "is_self_support_num": 1,
+      "material_tag": "棉类",
+      "price_band": "中端(20-50)",
+      "hot_score": 7.163342705034722
+    },
+    {
+      "product_id": "100174934669",
+      "title": "莫代尔7双<font class=\"skcolor_ljg\">袜子</font>男士100%纯棉春夏款透气运动防臭<font class=\"skcolor_ljg\">袜子</font>透气商务中长筒袜",
+      "price": 32.9,
+      "comments_count": 200000,
+      "shop_name": "莫代尔内衣京东自营旗舰店",
+      "is_self_support_num": 1,
+      "material_tag": "棉类",
+      "price_band": "中端(20-50)",
+      "hot_score": 7.163342705034722
+    },
+    {
+      "product_id": "100004906892",
+      "title": "浪莎<font class=\"skcolor_ljg\">袜子</font>男士纯棉薄款夏季5A抗菌防臭男袜透气中筒网眼全棉商务棉袜",
+      "price": 35.0,
+      "comments_count": 200000,
+      "shop_name": "浪莎内衣京东自营旗舰店",
+      "is_self_support_num": 1,
+      "material_tag": "棉类",
+      "price_band": "中端(20-50)",
+      "hot_score": 7.163342705034722
+    },
+    {
+      "product_id": "100150431132",
+      "title": "京东京造【10双棉袜】男士<font class=\"skcolor_ljg\">袜子</font>男新疆棉抑菌透气中筒袜男春夏运动防臭男黑 京东自营",
+      "price": 39.9,
+      "comments_count": 200000,
+      "shop_name": "京东京造自营旗舰店",
+      "is_self_support_num": 1,
+      "material_tag": "棉类",
+      "price_band": "中端(20-50)",
+      "hot_score": 7.163342705034722
+    },
+    {
+      "product_id": "100339785338",
+      "title": "七匹狼【网眼透气】<font class=\"skcolor_ljg\">袜子</font>男纯棉夏茶树精油10A抗菌止痒防臭100%全棉中筒",
+      "price": 49.89,
+      "comments_count": 200000,
+      "shop_name": "七匹狼内衣京东自营专卖店",
+      "is_self_support_num": 1,
+      "material_tag": "棉类",
+      "price_band": "中端(20-50)",
+      "hot_score": 7.163342705034722
+    }
+  ],
+  "chosen_product": {
+    "product_id": "3034383",
+    "title": "浪莎<font class=\"skcolor_ljg\">袜子</font>男纯棉男袜抗菌全棉舒适黑色男士<font class=\"skcolor_ljg\">袜子</font>中筒商务休闲棉袜6双装",
+    "price_raw": 36.0,
+    "comments_raw": "200万+",
+    "shop_name": "浪莎京东自营官方旗舰店",
+    "is_self_support": 1,
+    "color": "【纯棉抗菌】黑2藏青2深灰2",
+    "info": "已售200万+",
+    "price": 36.0,
+    "comments_count": 2000000,
+    "is_self_support_num": 1,
+    "full_text": "浪莎<font class=\"skcolor_ljg\">袜子</font>男纯棉男袜抗菌全棉舒适黑色男士<font class=\"skcolor_ljg\">袜子</font>中筒商务休闲棉袜6双装 已售200万+ 【纯棉抗菌】黑2藏青2深灰2",
+    "brand": "浪莎京东自营",
+    "material_tag": "棉类",
+    "thickness_tag": "常规/未标注",
+    "season_tag": "未标注",
+    "sock_type_tag": "中筒",
+    "price_band": "中端(20-50)",
+    "hot_score": 8.429762031188254
+  }
+}
